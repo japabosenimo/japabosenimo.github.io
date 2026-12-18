@@ -1,0 +1,1 @@
+# japabosenimo.github.io
